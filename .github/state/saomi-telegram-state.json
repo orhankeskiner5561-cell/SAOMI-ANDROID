@@ -111366,18 +111366,21 @@
       "riskAtr": 2.23,
       "commentary": "ORHAN SETUP — Destek/direnç kırılımı → rol değişimi → likidite süpürmesi → yeniden içeri giriş → trend çizgisi kırılımı + onay. HTF bilgi: 1W ↔ · 1D ↓ · 4H ↓ · 1H ↓. Bolge 0.12497–0.12543 · temas 24 · rol degisimi EVET · sikisma 3/4. LONG giris 0.1254. STOP 0.12252 · TP1 0.129 · TP2 0.13116 · TP3 0.13404. STOP rastgele ATR değildir; likiditeyi alan son yapısal dip/tepenin hemen dışındadır. TP1 sonrası stop girişe, TP2 sonrası TP1 seviyesine taşınır.",
       "commentaryProvider": "SAOMI ORHAN MANUAL S/R + TRENDLINE CONFLUENCE",
-      "status": "WAIT_ENTRY",
-      "stage": 0,
-      "enteredAt": null,
+      "status": "TP2",
+      "stage": 2,
+      "enteredAt": "2026-11-28T22:47:59.730Z",
       "lastCheckedAt": "2026-11-28T22:47:59.184Z",
       "notified": {
-        "entry": false,
-        "tp1": false,
-        "tp2": false,
+        "entry": true,
+        "tp1": true,
+        "tp2": true,
         "tp3": false,
         "stop": false,
         "ambiguous": false
-      }
+      },
+      "initialStop": 0.1225195617224558,
+      "entryCandleOpenTime": 1795906020000,
+      "lastDeliveryError": null
     }
   },
   "history": [
@@ -256454,13 +256457,13 @@
     }
   ],
   "performance": {
-    "updatedAt": "2026-11-28T13:41:17.216Z",
+    "updatedAt": "2026-11-29T02:11:46.088Z",
     "scoredTrades": 196,
     "wins": 12,
     "losses": 184,
     "winRate": 6.12,
-    "tp1Reached": 71,
-    "tp2Reached": 28,
+    "tp1Reached": 72,
+    "tp2Reached": 29,
     "tp3Reached": 12,
     "stopAfterTp1": 41,
     "stopAfterTp2": 14,
@@ -256468,9 +256471,9 @@
     "expired": 35,
     "expiredBeforeEntry": 6,
     "expiredAfterEntry": 29,
-    "active": 0,
+    "active": 1,
     "waitingEntry": 0,
-    "inTrade": 0,
+    "inTrade": 1,
     "byTimeframe": {
       "1m": {
         "scoredTrades": 72,
@@ -256495,8 +256498,8 @@
         "wins": 2,
         "losses": 57,
         "winRate": 3.39,
-        "tp1Reached": 17,
-        "tp2Reached": 6,
+        "tp1Reached": 18,
+        "tp2Reached": 7,
         "tp3Reached": 2,
         "stopAfterTp1": 10,
         "stopAfterTp2": 4,
@@ -256504,9 +256507,9 @@
         "expired": 14,
         "expiredBeforeEntry": 1,
         "expiredAfterEntry": 13,
-        "active": 0,
+        "active": 1,
         "waitingEntry": 0,
-        "inTrade": 0
+        "inTrade": 1
       },
       "15m": {
         "scoredTrades": 45,
@@ -256584,7 +256587,7 @@
     "rc562": {
       "setupVersion": "RC5.62_ORHAN_VOLUME_IMPULSE",
       "targetSignals": 20,
-      "signalsSeen": 116,
+      "signalsSeen": 117,
       "targetProgressPct": 100,
       "completedTrades": 91,
       "readyForReview": true,
@@ -256593,8 +256596,8 @@
       "wins": 7,
       "losses": 84,
       "winRate": 7.69,
-      "tp1Reached": 35,
-      "tp2Reached": 14,
+      "tp1Reached": 36,
+      "tp2Reached": 15,
       "tp3Reached": 7,
       "stopAfterTp1": 20,
       "stopAfterTp2": 6,
@@ -256602,9 +256605,9 @@
       "expired": 25,
       "expiredBeforeEntry": 1,
       "expiredAfterEntry": 24,
-      "active": 0,
+      "active": 1,
       "waitingEntry": 0,
-      "inTrade": 0,
+      "inTrade": 1,
       "byTimeframe": {
         "1m": {
           "scoredTrades": 27,
@@ -256629,8 +256632,8 @@
           "wins": 1,
           "losses": 32,
           "winRate": 3.03,
-          "tp1Reached": 11,
-          "tp2Reached": 4,
+          "tp1Reached": 12,
+          "tp2Reached": 5,
           "tp3Reached": 1,
           "stopAfterTp1": 6,
           "stopAfterTp2": 3,
@@ -256638,9 +256641,9 @@
           "expired": 12,
           "expiredBeforeEntry": 0,
           "expiredAfterEntry": 12,
-          "active": 0,
+          "active": 1,
           "waitingEntry": 0,
-          "inTrade": 0
+          "inTrade": 1
         },
         "15m": {
           "scoredTrades": 23,
