@@ -113095,18 +113095,21 @@
       "riskAtr": 5.71,
       "commentary": "ORHAN SETUP — Destek/direnç kırılımı → rol değişimi → likidite süpürmesi → yeniden içeri giriş → trend çizgisi kırılımı + onay. HTF bilgi: 1W ↓ · 1D ↓ · 4H ↑ · 1H ↔. Bolge 0.12947–0.12973 · temas 63 · rol degisimi EVET · sikisma 3/4. SHORT giris 0.1283. STOP 0.1325 · TP1 0.12305 · TP2 0.11989 · TP3 0.11569. STOP rastgele ATR değildir; likiditeyi alan son yapısal dip/tepenin hemen dışındadır. TP1 sonrası stop girişe, TP2 sonrası TP1 seviyesine taşınır.",
       "commentaryProvider": "SAOMI ORHAN MANUAL S/R + TRENDLINE CONFLUENCE",
-      "status": "WAIT_ENTRY",
+      "status": "ACTIVE",
       "stage": 0,
-      "enteredAt": null,
+      "enteredAt": "2026-12-08T01:25:41.108Z",
       "lastCheckedAt": "2026-12-08T01:25:39.223Z",
       "notified": {
-        "entry": false,
+        "entry": true,
         "tp1": false,
         "tp2": false,
         "tp3": false,
         "stop": false,
         "ambiguous": false
-      }
+      },
+      "initialStop": 0.1325030791396939,
+      "entryCandleOpenTime": 1796693100000,
+      "lastDeliveryError": null
     }
   },
   "history": [
@@ -262056,7 +262059,7 @@
     }
   ],
   "performance": {
-    "updatedAt": "2026-12-07T21:03:36.339Z",
+    "updatedAt": "2026-12-08T07:03:32.429Z",
     "scoredTrades": 199,
     "wins": 12,
     "losses": 187,
@@ -262070,9 +262073,9 @@
     "expired": 38,
     "expiredBeforeEntry": 6,
     "expiredAfterEntry": 32,
-    "active": 0,
+    "active": 1,
     "waitingEntry": 0,
-    "inTrade": 0,
+    "inTrade": 1,
     "byTimeframe": {
       "1m": {
         "scoredTrades": 73,
@@ -262124,9 +262127,9 @@
         "expired": 8,
         "expiredBeforeEntry": 2,
         "expiredAfterEntry": 6,
-        "active": 0,
+        "active": 1,
         "waitingEntry": 0,
-        "inTrade": 0
+        "inTrade": 1
       },
       "30m": {
         "scoredTrades": 20,
@@ -262186,7 +262189,7 @@
     "rc562": {
       "setupVersion": "RC5.62_ORHAN_VOLUME_IMPULSE",
       "targetSignals": 20,
-      "signalsSeen": 122,
+      "signalsSeen": 123,
       "targetProgressPct": 100,
       "completedTrades": 94,
       "readyForReview": true,
@@ -262204,9 +262207,9 @@
       "expired": 28,
       "expiredBeforeEntry": 1,
       "expiredAfterEntry": 27,
-      "active": 0,
+      "active": 1,
       "waitingEntry": 0,
-      "inTrade": 0,
+      "inTrade": 1,
       "byTimeframe": {
         "1m": {
           "scoredTrades": 28,
@@ -262258,9 +262261,9 @@
           "expired": 7,
           "expiredBeforeEntry": 1,
           "expiredAfterEntry": 6,
-          "active": 0,
+          "active": 1,
           "waitingEntry": 0,
-          "inTrade": 0
+          "inTrade": 1
         },
         "30m": {
           "scoredTrades": 8,
