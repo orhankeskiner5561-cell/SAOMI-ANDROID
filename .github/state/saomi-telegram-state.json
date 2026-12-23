@@ -120700,14 +120700,60 @@
             },
             "verdict": "TERS_MAJOR",
             "commentary": "CVXUSDT 30m recheck: major SHORT · trend/EMA200/PA WAIT · 1W ↔ · 1D ↔ · 4H ↓ · 1H ↑"
+          },
+          {
+            "no": 2,
+            "checkedAt": "2026-12-23T09:14:28.510Z",
+            "candleCloseTime": 1798016399999,
+            "price": 0.876,
+            "originalDirection": "LONG",
+            "majorDirection": "SHORT",
+            "majorConviction": 67,
+            "currentDirection": "LONG",
+            "currentConfidence": 79,
+            "lowerTrend": {
+              "ema200": 0.8713316631902,
+              "alignment": "LONG",
+              "structure": "RANGE",
+              "ema200Side": "LONG",
+              "ema200Cross": {
+                "side": "UP",
+                "time": 1797993000000,
+                "index": 486,
+                "ageBars": 12
+              },
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1797969600000,
+                "price": 0.872,
+                "index": 473,
+                "breakClose": 0.877,
+                "ageBars": 25
+              }
+            },
+            "lowerPriceAction": {
+              "structureTrend": "RANGE",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1797969600000,
+                "price": 0.872,
+                "index": 473,
+                "breakClose": 0.877,
+                "ageBars": 25
+              }
+            },
+            "verdict": "TERS_MAJOR",
+            "commentary": "CVXUSDT 30m recheck: major SHORT · trend/EMA200/PA LONG · 1W ↔ · 1D ↔ · 4H ↓ · 1H ↑"
           }
         ],
-        "lastCandleCloseTime": 1797992999999,
+        "lastCandleCloseTime": 1798016399999,
         "summary": {
           "same": 0,
           "wait": 0,
-          "opposite": 1,
-          "total": 1
+          "opposite": 2,
+          "total": 2
         }
       }
     },
@@ -121352,14 +121398,60 @@
             },
             "verdict": "TERS_MINOR",
             "commentary": "ENAUSDC 15m recheck: major LONG · trend/EMA200/PA SHORT · 1W ↔ · 1D ↑ · 4H ↔ · 1H ↑"
+          },
+          {
+            "no": 2,
+            "checkedAt": "2026-12-23T09:14:30.165Z",
+            "candleCloseTime": 1798016399999,
+            "price": 0.11964,
+            "originalDirection": "LONG",
+            "majorDirection": "LONG",
+            "majorConviction": 90,
+            "currentDirection": "WAIT",
+            "currentConfidence": 55,
+            "lowerTrend": {
+              "ema200": 0.12014385568097427,
+              "alignment": "NEUTRAL",
+              "structure": "UP",
+              "ema200Side": "SHORT",
+              "ema200Cross": {
+                "side": "DOWN",
+                "time": 1798014600000,
+                "index": 497,
+                "ageBars": 1
+              },
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1798000200000,
+                "price": 0.12037,
+                "index": 481,
+                "breakClose": 0.12099,
+                "ageBars": 17
+              }
+            },
+            "lowerPriceAction": {
+              "structureTrend": "UP",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1798000200000,
+                "price": 0.12037,
+                "index": 481,
+                "breakClose": 0.12099,
+                "ageBars": 17
+              }
+            },
+            "verdict": "BEKLE",
+            "commentary": "ENAUSDC 15m recheck: major LONG · trend/EMA200/PA WAIT · 1W ↔ · 1D ↑ · 4H ↔ · 1H ↑"
           }
         ],
-        "lastCandleCloseTime": 1797993899999,
+        "lastCandleCloseTime": 1798016399999,
         "summary": {
           "same": 0,
-          "wait": 0,
+          "wait": 1,
           "opposite": 1,
-          "total": 1
+          "total": 2
         }
       }
     },
@@ -122004,14 +122096,60 @@
             },
             "verdict": "TERS_MINOR",
             "commentary": "ENAUSDT 15m recheck: major LONG · trend/EMA200/PA SHORT · 1W ↔ · 1D ↑ · 4H ↔ · 1H ↑"
+          },
+          {
+            "no": 2,
+            "checkedAt": "2026-12-23T09:14:32.517Z",
+            "candleCloseTime": 1798016399999,
+            "price": 0.11981,
+            "originalDirection": "LONG",
+            "majorDirection": "LONG",
+            "majorConviction": 90,
+            "currentDirection": "SHORT",
+            "currentConfidence": 67,
+            "lowerTrend": {
+              "ema200": 0.12031806005372073,
+              "alignment": "SHORT",
+              "structure": "UP",
+              "ema200Side": "SHORT",
+              "ema200Cross": {
+                "side": "DOWN",
+                "time": 1798014600000,
+                "index": 497,
+                "ageBars": 1
+              },
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1797970500000,
+                "price": 0.11815,
+                "index": 448,
+                "breakClose": 0.11839,
+                "ageBars": 50
+              }
+            },
+            "lowerPriceAction": {
+              "structureTrend": "UP",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1797970500000,
+                "price": 0.11815,
+                "index": 448,
+                "breakClose": 0.11839,
+                "ageBars": 50
+              }
+            },
+            "verdict": "TERS_MINOR",
+            "commentary": "ENAUSDT 15m recheck: major LONG · trend/EMA200/PA SHORT · 1W ↔ · 1D ↑ · 4H ↔ · 1H ↑"
           }
         ],
-        "lastCandleCloseTime": 1797993899999,
+        "lastCandleCloseTime": 1798016399999,
         "summary": {
           "same": 0,
           "wait": 0,
-          "opposite": 1,
-          "total": 1
+          "opposite": 2,
+          "total": 2
         }
       }
     }
@@ -283175,51 +283313,51 @@
     }
   },
   "scannerUniverse": {
-    "cursor": 233,
+    "cursor": 273,
     "total": 561,
-    "lastRefreshAt": "2026-12-23T02:50:03.616Z",
-    "lastBatchAt": "2026-12-23T02:50:03.616Z",
+    "lastRefreshAt": "2026-12-23T09:14:26.656Z",
+    "lastBatchAt": "2026-12-23T09:14:26.656Z",
     "lastBatch": [
-      "ERAUSDT",
-      "ESPORTSUSDT",
-      "ESPUSDT",
-      "ETCUSDT",
-      "ETHBTC",
-      "ETHFIUSDC",
-      "ETHFIUSDT",
-      "ETHU",
-      "ETHUSD1",
-      "ETHUSDC",
-      "ETHUSDT",
-      "ETHWUSDT",
-      "EULUSDT",
-      "EVAAUSDT",
-      "FARTCOINUSDT",
-      "FETUSDT",
-      "FFUSDT",
-      "FHEUSDT",
-      "FIDAUSDT",
-      "FIGHTUSDT",
-      "FILUSDC",
-      "FILUSDT",
-      "FLOCKUSDT",
-      "FLOWUSDT",
-      "FLUIDUSDT",
-      "FLUXUSDT",
-      "FOGOUSDT",
-      "FOLKSUSDT",
-      "FORMUSDT",
-      "FRAXUSDT",
-      "FUSDT",
-      "GALAUSDT",
-      "GASUSDT",
-      "GENIUSUSDT",
-      "GIGGLEUSDT",
-      "GLMUSDT",
-      "GMTUSDT",
-      "GMXUSDT",
-      "GOATUSDT",
-      "GPSUSDT"
+      "GRAMUSDT",
+      "GRASSUSDT",
+      "GRIFFAINUSDT",
+      "GRTUSDT",
+      "GRVTUSDT",
+      "GTCUSDT",
+      "GUNUSDT",
+      "GUSDT",
+      "GWEIUSDT",
+      "HAEDALUSDT",
+      "HANAUSDT",
+      "HBARUSDC",
+      "HBARUSDT",
+      "HEMIUSDT",
+      "HIVEUSDT",
+      "HMSTRUSDT",
+      "HOLOUSDT",
+      "HOMEUSDT",
+      "HOTUSDT",
+      "HUMAUSDT",
+      "HUSDT",
+      "HYPERUSDT",
+      "HYPEUSDC",
+      "HYPEUSDT",
+      "ICNTUSDT",
+      "ICPUSDT",
+      "IDOLUSDT",
+      "IDUSDT",
+      "ILVUSDT",
+      "IMXUSDT",
+      "INITUSDT",
+      "INJUSDT",
+      "INUSDT",
+      "INXUSDT",
+      "IOSTUSDT",
+      "IOTAUSDT",
+      "IOTXUSDT",
+      "IOUSDT",
+      "IRYSUSDT",
+      "JASMYUSDT"
     ],
     "batchSize": 40,
     "cyclesCompleted": 29
@@ -283239,7 +283377,7 @@
     "endpoint": "https://saomi-trade-ai.vercel.app",
     "allFutures": true,
     "validated": true,
-    "validatedAt": "2026-12-23T02:50:01.979Z",
+    "validatedAt": "2026-12-23T09:14:24.927Z",
     "symbolPolicy": "binance-usdm-trading-perpetual",
     "probeSymbol": "0GUSDT"
   }
