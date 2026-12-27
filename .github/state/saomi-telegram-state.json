@@ -123478,7 +123478,65 @@
       },
       "initialStop": 2.1825450937348685,
       "entryCandleOpenTime": 1798357620000,
-      "lastDeliveryError": null
+      "lastDeliveryError": null,
+      "reanalysis": {
+        "max": 3,
+        "snapshots": [
+          {
+            "no": 1,
+            "checkedAt": "2026-12-27T14:49:53.351Z",
+            "candleCloseTime": 1798381799999,
+            "price": 2.25,
+            "originalDirection": "LONG",
+            "majorDirection": "LONG",
+            "majorConviction": 67,
+            "currentDirection": "LONG",
+            "currentConfidence": 91,
+            "lowerTrend": {
+              "ema200": 2.229773443005707,
+              "alignment": "LONG",
+              "structure": "RANGE",
+              "ema200Side": "LONG",
+              "ema200Cross": {
+                "side": "UP",
+                "time": 1798371000000,
+                "index": 493,
+                "ageBars": 5
+              },
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1798380000000,
+                "price": 2.245,
+                "index": 498,
+                "breakClose": 2.25,
+                "ageBars": 0
+              }
+            },
+            "lowerPriceAction": {
+              "structureTrend": "RANGE",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1798380000000,
+                "price": 2.245,
+                "index": 498,
+                "breakClose": 2.25,
+                "ageBars": 0
+              }
+            },
+            "verdict": "AYNI_YON",
+            "commentary": "ORDIUSDC 30m recheck: major LONG · trend/EMA200/PA LONG · 1W ↔ · 1D ↑ · 4H ↓ · 1H ↑"
+          }
+        ],
+        "lastCandleCloseTime": 1798381799999,
+        "summary": {
+          "same": 1,
+          "wait": 0,
+          "opposite": 0,
+          "total": 1
+        }
+      }
     },
     "PREDICTUSDT|futures|30m|LONG|ORHAN_SR_BREAKOUT_CONFIRM:1798354800000": {
       "fingerprint": "PREDICTUSDT|futures|30m|LONG|SHORT|ORHAN_SR_BREAKOUT_CONFIRM|0||0||0||",
@@ -124032,7 +124090,60 @@
       },
       "initialStop": 0.6814890256788728,
       "entryCandleOpenTime": 1798357500000,
-      "lastDeliveryError": null
+      "lastDeliveryError": null,
+      "reanalysis": {
+        "max": 3,
+        "snapshots": [
+          {
+            "no": 1,
+            "checkedAt": "2026-12-27T14:49:55.200Z",
+            "candleCloseTime": 1798381799999,
+            "price": 0.688,
+            "originalDirection": "LONG",
+            "majorDirection": "SHORT",
+            "majorConviction": 90,
+            "currentDirection": "LONG",
+            "currentConfidence": 67,
+            "lowerTrend": {
+              "ema200": 0.7024378470422861,
+              "alignment": "LONG",
+              "structure": "UP",
+              "ema200Side": "SHORT",
+              "ema200Cross": null,
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1798351200000,
+                "price": 0.6928,
+                "index": 482,
+                "breakClose": 0.696,
+                "ageBars": 16
+              }
+            },
+            "lowerPriceAction": {
+              "structureTrend": "UP",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1798351200000,
+                "price": 0.6928,
+                "index": 482,
+                "breakClose": 0.696,
+                "ageBars": 16
+              }
+            },
+            "verdict": "TERS_MAJOR",
+            "commentary": "PREDICTUSDT 30m recheck: major SHORT · trend/EMA200/PA LONG · 1W ↔ · 1D ↔ · 4H ↓ · 1H ↓"
+          }
+        ],
+        "lastCandleCloseTime": 1798381799999,
+        "summary": {
+          "same": 0,
+          "wait": 0,
+          "opposite": 1,
+          "total": 1
+        }
+      }
     }
   },
   "history": [
@@ -290010,51 +290121,51 @@
     }
   },
   "scannerUniverse": {
-    "cursor": 392,
+    "cursor": 432,
     "total": 561,
-    "lastRefreshAt": "2026-12-27T07:43:48.053Z",
-    "lastBatchAt": "2026-12-27T07:43:48.053Z",
+    "lastRefreshAt": "2026-12-27T14:49:51.598Z",
+    "lastBatchAt": "2026-12-27T14:49:51.598Z",
     "lastBatch": [
-      "OGUSDT",
-      "ONDOUSDT",
-      "ONEUSDT",
-      "ONGUSDT",
-      "ONTUSDT",
-      "ONUSDT",
-      "OPENUSDT",
-      "OPGUSDT",
-      "OPNUSDT",
-      "OPUSDT",
-      "ORCAUSDT",
-      "ORDERUSDT",
-      "ORDIUSDC",
-      "ORDIUSDT",
-      "OUSDT",
-      "PARTIUSDT",
-      "PAXGUSDT",
-      "PENDLEUSDT",
-      "PENGUUSDC",
-      "PENGUUSDT",
-      "PEOPLEUSDT",
-      "PHAROSUSDT",
-      "PHAUSDT",
-      "PIEVERSEUSDT",
-      "PIPPINUSDT",
-      "PIXELUSDT",
-      "PLAYUSDT",
-      "PLUMEUSDT",
-      "POLUSDT",
-      "POLYXUSDT",
-      "PONSUSDT",
-      "POPCATUSDT",
-      "PORTALUSDT",
-      "POWERUSDT",
-      "POWRUSDT",
-      "PREDICTUSDT",
-      "PRLUSDT",
-      "PROMUSDT",
-      "PROVEUSDT",
-      "PUMPUSDT"
+      "PUNDIXUSDT",
+      "PYTHUSDT",
+      "QNTUSDT",
+      "QTUMUSDT",
+      "QUSDT",
+      "RAREUSDT",
+      "RAVEUSDT",
+      "RAYSOLUSDT",
+      "RECALLUSDT",
+      "REDUSDT",
+      "RENDERUSDT",
+      "RESOLVUSDT",
+      "REUSDT",
+      "REZUSDT",
+      "RIFUSDT",
+      "RIVERUSDT",
+      "RLCUSDT",
+      "ROBOUSDT",
+      "RONINUSDT",
+      "ROSEUSDT",
+      "RPLUSDT",
+      "RSRUSDT",
+      "RUNEUSDT",
+      "RVNUSDT",
+      "SAFEUSDT",
+      "SAGAUSDT",
+      "SAHARAUSDT",
+      "SANDUSDT",
+      "SANTOSUSDT",
+      "SAPIENUSDT",
+      "SCRUSDT",
+      "SEIUSDT",
+      "SENTUSDT",
+      "SFPUSDT",
+      "SHELLUSDT",
+      "SIGNUSDT",
+      "SIRENUSDT",
+      "SKLUSDT",
+      "SKRUSDT",
+      "SKYAIUSDT"
     ],
     "batchSize": 40,
     "cyclesCompleted": 30
@@ -290074,7 +290185,7 @@
     "endpoint": "https://saomi-trade-ai.vercel.app",
     "allFutures": true,
     "validated": true,
-    "validatedAt": "2026-12-27T07:43:46.831Z",
+    "validatedAt": "2026-12-27T14:49:50.209Z",
     "symbolPolicy": "binance-usdm-trading-perpetual",
     "probeSymbol": "0GUSDT"
   }
