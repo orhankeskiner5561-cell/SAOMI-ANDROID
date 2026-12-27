@@ -123464,18 +123464,21 @@
       "riskAtr": 3.03,
       "commentary": "ORHAN SETUP — Destek/direnç kırılımı → rol değişimi → likidite süpürmesi → yeniden içeri giriş → trend çizgisi kırılımı + onay. HTF bilgi: 1W ↔ · 1D ↑ · 4H ↓ · 1H ↔. Bolge 2.2001–2.2039 · temas 37 · rol degisimi EVET · sikisma 3/4. LONG giris 2.214. STOP 2.1825 · TP1 2.2533 · TP2 2.2769 · TP3 2.3084. STOP rastgele ATR değildir; likiditeyi alan son yapısal dip/tepenin hemen dışındadır. TP1 sonrası stop girişe, TP2 sonrası TP1 seviyesine taşınır.",
       "commentaryProvider": "SAOMI ORHAN MANUAL S/R + TRENDLINE CONFLUENCE",
-      "status": "WAIT_ENTRY",
+      "status": "ACTIVE",
       "stage": 0,
-      "enteredAt": null,
+      "enteredAt": "2026-12-27T07:47:37.265Z",
       "lastCheckedAt": "2026-12-27T07:44:16.848Z",
       "notified": {
-        "entry": false,
+        "entry": true,
         "tp1": false,
         "tp2": false,
         "tp3": false,
         "stop": false,
         "ambiguous": false
-      }
+      },
+      "initialStop": 2.1825450937348685,
+      "entryCandleOpenTime": 1798357620000,
+      "lastDeliveryError": null
     },
     "PREDICTUSDT|futures|30m|LONG|ORHAN_SR_BREAKOUT_CONFIRM:1798354800000": {
       "fingerprint": "PREDICTUSDT|futures|30m|LONG|SHORT|ORHAN_SR_BREAKOUT_CONFIRM|0||0||0||",
@@ -124015,18 +124018,21 @@
       "riskAtr": 3.66,
       "commentary": "ORHAN SETUP — Destek/direnç kırılımı → rol değişimi → likidite süpürmesi → yeniden içeri giriş → trend çizgisi kırılımı + onay. HTF bilgi: 1W ↔ · 1D ↔ · 4H ↓ · 1H ↓. Bolge 0.69174–0.69356 · temas 47 · rol degisimi EVET · sikisma 3/4. LONG giris 0.7001. STOP 0.68149 · TP1 0.72336 · TP2 0.73732 · TP3 0.75593. STOP rastgele ATR değildir; likiditeyi alan son yapısal dip/tepenin hemen dışındadır. TP1 sonrası stop girişe, TP2 sonrası TP1 seviyesine taşınır.",
       "commentaryProvider": "SAOMI ORHAN MANUAL S/R + TRENDLINE CONFLUENCE",
-      "status": "WAIT_ENTRY",
+      "status": "ACTIVE",
       "stage": 0,
-      "enteredAt": null,
+      "enteredAt": "2026-12-27T07:45:12.594Z",
       "lastCheckedAt": "2026-12-27T07:45:06.668Z",
       "notified": {
-        "entry": false,
+        "entry": true,
         "tp1": false,
         "tp2": false,
         "tp3": false,
         "stop": false,
         "ambiguous": false
-      }
+      },
+      "initialStop": 0.6814890256788728,
+      "entryCandleOpenTime": 1798357500000,
+      "lastDeliveryError": null
     }
   },
   "history": [
@@ -289740,7 +289746,7 @@
     }
   ],
   "performance": {
-    "updatedAt": "2026-12-26T23:00:08.031Z",
+    "updatedAt": "2026-12-27T08:52:15.320Z",
     "scoredTrades": 217,
     "wins": 13,
     "losses": 204,
@@ -289754,9 +289760,9 @@
     "expired": 45,
     "expiredBeforeEntry": 6,
     "expiredAfterEntry": 39,
-    "active": 0,
+    "active": 2,
     "waitingEntry": 0,
-    "inTrade": 0,
+    "inTrade": 2,
     "byTimeframe": {
       "1m": {
         "scoredTrades": 76,
@@ -289826,9 +289832,9 @@
         "expired": 12,
         "expiredBeforeEntry": 2,
         "expiredAfterEntry": 10,
-        "active": 0,
+        "active": 2,
         "waitingEntry": 0,
-        "inTrade": 0
+        "inTrade": 2
       },
       "1h": {
         "scoredTrades": 0,
@@ -289870,7 +289876,7 @@
     "rc562": {
       "setupVersion": "RC5.62_ORHAN_VOLUME_IMPULSE",
       "targetSignals": 20,
-      "signalsSeen": 147,
+      "signalsSeen": 149,
       "targetProgressPct": 100,
       "completedTrades": 112,
       "readyForReview": true,
@@ -289888,9 +289894,9 @@
       "expired": 35,
       "expiredBeforeEntry": 1,
       "expiredAfterEntry": 34,
-      "active": 0,
+      "active": 2,
       "waitingEntry": 0,
-      "inTrade": 0,
+      "inTrade": 2,
       "byTimeframe": {
         "1m": {
           "scoredTrades": 31,
@@ -289960,9 +289966,9 @@
           "expired": 8,
           "expiredBeforeEntry": 0,
           "expiredAfterEntry": 8,
-          "active": 0,
+          "active": 2,
           "waitingEntry": 0,
-          "inTrade": 0
+          "inTrade": 2
         },
         "1h": {
           "scoredTrades": 0,
