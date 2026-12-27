@@ -124117,14 +124117,60 @@
             },
             "verdict": "TERS_MAJOR",
             "commentary": "PREDICTUSDT 30m recheck: major SHORT · trend/EMA200/PA LONG · 1W ↔ · 1D ↔ · 4H ↓ · 1H ↓"
+          },
+          {
+            "no": 3,
+            "checkedAt": "2026-12-27T22:55:31.770Z",
+            "candleCloseTime": 1798410599999,
+            "price": 0.6953,
+            "originalDirection": "LONG",
+            "majorDirection": "SHORT",
+            "majorConviction": 90,
+            "currentDirection": "WAIT",
+            "currentConfidence": 55,
+            "lowerTrend": {
+              "ema200": 0.7009819207031492,
+              "alignment": "NEUTRAL",
+              "structure": "UP",
+              "ema200Side": "SHORT",
+              "ema200Cross": {
+                "side": "DOWN",
+                "time": 1798399800000,
+                "index": 493,
+                "ageBars": 5
+              },
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1798396200000,
+                "price": 0.6925,
+                "index": 491,
+                "breakClose": 0.6975,
+                "ageBars": 7
+              }
+            },
+            "lowerPriceAction": {
+              "structureTrend": "UP",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "UP",
+                "time": 1798396200000,
+                "price": 0.6925,
+                "index": 491,
+                "breakClose": 0.6975,
+                "ageBars": 7
+              }
+            },
+            "verdict": "TERS_MAJOR",
+            "commentary": "PREDICTUSDT 30m recheck: major SHORT · trend/EMA200/PA WAIT · 1W ↔ · 1D ↔ · 4H ↓ · 1H ↓"
           }
         ],
-        "lastCandleCloseTime": 1798397999999,
+        "lastCandleCloseTime": 1798410599999,
         "summary": {
           "same": 0,
           "wait": 0,
-          "opposite": 2,
-          "total": 2
+          "opposite": 3,
+          "total": 3
         }
       }
     },
@@ -124718,7 +124764,65 @@
       },
       "initialStop": 1.771902825893152,
       "entryCandleOpenTime": 1798398900000,
-      "lastDeliveryError": null
+      "lastDeliveryError": null,
+      "reanalysis": {
+        "max": 3,
+        "snapshots": [
+          {
+            "no": 1,
+            "checkedAt": "2026-12-27T22:55:34.024Z",
+            "candleCloseTime": 1798411499999,
+            "price": 1.72,
+            "originalDirection": "SHORT",
+            "majorDirection": "SHORT",
+            "majorConviction": 90,
+            "currentDirection": "SHORT",
+            "currentConfidence": 91,
+            "lowerTrend": {
+              "ema200": 1.7587650074630385,
+              "alignment": "SHORT",
+              "structure": "DOWN",
+              "ema200Side": "SHORT",
+              "ema200Cross": {
+                "side": "DOWN",
+                "time": 1798385400000,
+                "index": 470,
+                "ageBars": 28
+              },
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798410600000,
+                "price": 1.73,
+                "index": 498,
+                "breakClose": 1.72,
+                "ageBars": 0
+              }
+            },
+            "lowerPriceAction": {
+              "structureTrend": "DOWN",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798410600000,
+                "price": 1.73,
+                "index": 498,
+                "breakClose": 1.72,
+                "ageBars": 0
+              }
+            },
+            "verdict": "AYNI_YON",
+            "commentary": "SSVUSDT 15m recheck: major SHORT · trend/EMA200/PA SHORT · 1W ↓ · 1D ↓ · 4H ↓ · 1H ↓"
+          }
+        ],
+        "lastCandleCloseTime": 1798411499999,
+        "summary": {
+          "same": 1,
+          "wait": 0,
+          "opposite": 0,
+          "total": 1
+        }
+      }
     }
   },
   "history": [
@@ -291382,51 +291486,51 @@
     }
   },
   "scannerUniverse": {
-    "cursor": 472,
+    "cursor": 512,
     "total": 561,
-    "lastRefreshAt": "2026-12-27T19:14:13.064Z",
-    "lastBatchAt": "2026-12-27T19:14:13.064Z",
+    "lastRefreshAt": "2026-12-27T22:55:29.925Z",
+    "lastBatchAt": "2026-12-27T22:55:29.925Z",
     "lastBatch": [
-      "SKYUSDT",
-      "SLPUSDT",
-      "SLXUSDT",
-      "SNXUSDT",
-      "SOLUSDC",
-      "SOLUSDT",
-      "SOLVUSDT",
-      "SOMIUSDT",
-      "SONICUSDT",
-      "SOONUSDT",
-      "SOPHUSDT",
-      "SPACEUSDT",
-      "SPELLUSDT",
-      "SPKUSDT",
-      "SPORTFUNUSDT",
-      "SPXUSDT",
-      "SQDUSDT",
-      "SSVUSDT",
-      "STABLEUSDT",
-      "STARUSDT",
-      "STBLUSDT",
-      "STEEMUSDT",
-      "STOUSDT",
-      "STRKUSDT",
-      "STXUSDT",
-      "SUIUSDC",
-      "SUIUSDT",
-      "SUNUSDT",
-      "SUPERUSDT",
-      "SUSDT",
-      "SUSHIUSDT",
-      "SWARMSUSDT",
-      "SXTUSDT",
-      "SYNUSDT",
-      "SYRUPUSDT",
-      "TACUSDT",
-      "TAGUSDT",
-      "TAIKOUSDT",
-      "TAKEUSDT",
-      "TAOUSDT"
+      "TAUSDT",
+      "THETAUSDT",
+      "THEUSDT",
+      "TIAUSDC",
+      "TIAUSDT",
+      "TLMUSDT",
+      "TNSRUSDT",
+      "TOSHIUSDT",
+      "TOWNSUSDT",
+      "TRADOORUSDT",
+      "TRBUSDT",
+      "TREEUSDT",
+      "TRIAUSDT",
+      "TRUMPUSDC",
+      "TRUMPUSDT",
+      "TRUSTUSDT",
+      "TRUTHUSDT",
+      "TRXUSDC",
+      "TRXUSDT",
+      "TSTUSDT",
+      "TURBOUSDT",
+      "TURTLEUSDT",
+      "TUSDT",
+      "TUTUSDT",
+      "TWTUSDT",
+      "UAIUSDT",
+      "UBUSDT",
+      "UMAUSDT",
+      "UNIUSDC",
+      "UNIUSDT",
+      "USDCUSDT",
+      "USELESSUSDT",
+      "USTCUSDT",
+      "USUALUSDT",
+      "USUSDT",
+      "VANAUSDT",
+      "VELVETUSDT",
+      "VETUSDT",
+      "VIRTUALUSDT",
+      "VTHOUSDT"
     ],
     "batchSize": 40,
     "cyclesCompleted": 30
@@ -291446,7 +291550,7 @@
     "endpoint": "https://saomi-trade-ai.vercel.app",
     "allFutures": true,
     "validated": true,
-    "validatedAt": "2026-12-27T19:14:11.806Z",
+    "validatedAt": "2026-12-27T22:55:28.571Z",
     "symbolPolicy": "binance-usdm-trading-perpetual",
     "probeSymbol": "0GUSDT"
   }
