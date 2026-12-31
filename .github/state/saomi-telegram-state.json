@@ -125200,9 +125200,1222 @@
       "riskAtr": 6.13,
       "commentary": "ORHAN SETUP — Destek/direnç kırılımı → rol değişimi → likidite süpürmesi → yeniden içeri giriş → trend çizgisi kırılımı + onay. HTF bilgi: 1W ↔ · 1D ↑ · 4H ↑ · 1H ↑. Bolge 0.0040481–0.0040533 · temas 34 · rol degisimi EVET · sikisma 3/4. SHORT giris 0.0040284. STOP 0.0040993 · TP1 0.0039397 · TP2 0.0038866 · TP3 0.0038156. STOP rastgele ATR değildir; likiditeyi alan son yapısal dip/tepenin hemen dışındadır. TP1 sonrası stop girişe, TP2 sonrası TP1 seviyesine taşınır.",
       "commentaryProvider": "SAOMI ORHAN MANUAL S/R + TRENDLINE CONFLUENCE"
+    },
+    "RVNUSDT|1m": {
+      "fingerprint": "RVNUSDT|futures|1m|LONG|SHORT|ORHAN_SR_BREAKOUT_CONFIRM|0||0||0||",
+      "structureKey": "RVNUSDT|futures|1m|LONG|SHORT|ORHAN_SR_BREAKOUT_CONFIRM|0||0||0||",
+      "signalId": "RVNUSDT|futures|1m|LONG|ORHAN_SR_BREAKOUT_CONFIRM:1798706220000",
+      "symbol": "RVNUSDT",
+      "market": "futures",
+      "timeframe": "1m",
+      "direction": "LONG",
+      "confidence": 94,
+      "riskReward": 3,
+      "sentAt": "2026-12-31T08:38:22.724Z",
+      "entry": 0.0004755,
+      "stop": 0.00046973553499999996,
+      "tp1": 0.00048270558125000006,
+      "tp2": 0.0004870289300000001,
+      "tp3": 0.0004927933950000002,
+      "messageId": 1280,
+      "analysisVersion": "RC5.48_ORHAN_SR_BREAKOUT_CONFIRM",
+      "setupVersion": "RC5.62_ORHAN_VOLUME_IMPULSE",
+      "cohortTarget": 20,
+      "topDownContext": {
+        "version": "RC5.48_ORHAN_SR_BREAKOUT_CONFIRM",
+        "order": [
+          "1w",
+          "1d",
+          "4h",
+          "1h"
+        ],
+        "builtAt": "2026-12-31T08:38:21.977Z",
+        "frames": [
+          {
+            "timeframe": "1w",
+            "bias": "SHORT",
+            "strength": 91,
+            "price": 0.0005369,
+            "atr": 0.00029766307327238646,
+            "trend": {
+              "ema200": 0.020744519940548885,
+              "alignment": "SHORT",
+              "structure": "DOWN",
+              "ema200Side": "SHORT",
+              "ema200Cross": null,
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1788739200000,
+                "price": 0.002551,
+                "index": 289,
+                "breakClose": 0.002254,
+                "ageBars": 15
+              }
+            },
+            "priceAction": {
+              "structureTrend": "DOWN",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1788739200000,
+                "price": 0.002551,
+                "index": 289,
+                "breakClose": 0.002254,
+                "ageBars": 15
+              }
+            },
+            "supertrend": null,
+            "volume": null,
+            "supportResistance": null,
+            "liquidity": null,
+            "fibonacci": null,
+            "smartMoney": null,
+            "reasons": [
+              "Trend DOWN",
+              "EMA200 SHORT",
+              "Trend kirilimi DOWN"
+            ]
+          },
+          {
+            "timeframe": "1d",
+            "bias": "SHORT",
+            "strength": 79,
+            "price": 0.0004663,
+            "atr": 0.000057706165678505237,
+            "trend": {
+              "ema200": 0.002330998137311132,
+              "alignment": "SHORT",
+              "structure": "RANGE",
+              "ema200Side": "SHORT",
+              "ema200Cross": null,
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798416000000,
+                "price": 0.0005124,
+                "index": 496,
+                "breakClose": 0.0004933,
+                "ageBars": 2
+              }
+            },
+            "priceAction": {
+              "structureTrend": "RANGE",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798416000000,
+                "price": 0.0005124,
+                "index": 496,
+                "breakClose": 0.0004933,
+                "ageBars": 2
+              }
+            },
+            "supertrend": null,
+            "volume": null,
+            "supportResistance": null,
+            "liquidity": null,
+            "fibonacci": null,
+            "smartMoney": null,
+            "reasons": [
+              "Trend RANGE",
+              "EMA200 SHORT",
+              "Trend kirilimi DOWN"
+            ]
+          },
+          {
+            "timeframe": "4h",
+            "bias": "SHORT",
+            "strength": 91,
+            "price": 0.000475,
+            "atr": 0.000015187740672675585,
+            "trend": {
+              "ema200": 0.0006528639753466406,
+              "alignment": "SHORT",
+              "structure": "DOWN",
+              "ema200Side": "SHORT",
+              "ema200Cross": null,
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798545600000,
+                "price": 0.000478,
+                "index": 488,
+                "breakClose": 0.0004651,
+                "ageBars": 10
+              }
+            },
+            "priceAction": {
+              "structureTrend": "DOWN",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798545600000,
+                "price": 0.000478,
+                "index": 488,
+                "breakClose": 0.0004651,
+                "ageBars": 10
+              }
+            },
+            "supertrend": null,
+            "volume": null,
+            "supportResistance": null,
+            "liquidity": null,
+            "fibonacci": null,
+            "smartMoney": null,
+            "reasons": [
+              "Trend DOWN",
+              "EMA200 SHORT",
+              "Trend kirilimi DOWN"
+            ]
+          },
+          {
+            "timeframe": "1h",
+            "bias": "SHORT",
+            "strength": 79,
+            "price": 0.000475,
+            "atr": 0.000007006762721604468,
+            "trend": {
+              "ema200": 0.0005200441814854254,
+              "alignment": "SHORT",
+              "structure": "RANGE",
+              "ema200Side": "SHORT",
+              "ema200Cross": null,
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798660800000,
+                "price": 0.0004595,
+                "index": 487,
+                "breakClose": 0.0004594,
+                "ageBars": 11
+              }
+            },
+            "priceAction": {
+              "structureTrend": "RANGE",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798660800000,
+                "price": 0.0004595,
+                "index": 487,
+                "breakClose": 0.0004594,
+                "ageBars": 11
+              }
+            },
+            "supertrend": null,
+            "volume": null,
+            "supportResistance": null,
+            "liquidity": null,
+            "fibonacci": null,
+            "smartMoney": null,
+            "reasons": [
+              "Trend RANGE",
+              "EMA200 SHORT",
+              "Trend kirilimi DOWN"
+            ]
+          }
+        ],
+        "major": {
+          "direction": "SHORT",
+          "longScore": 0,
+          "shortScore": 10,
+          "conviction": 90,
+          "summary": "1W ↓ · 1D ↓ · 4H ↓ · 1H ↓",
+          "warnings": [],
+          "supports": []
+        },
+        "decision": {
+          "allowed": true,
+          "direction": "LONG",
+          "majorDirection": "SHORT",
+          "summary": "1W ↓ · 1D ↓ · 4H ↓ · 1H ↓",
+          "conviction": 90,
+          "blockers": [],
+          "warnings": [
+            "HTF bilgi amaclidir; Orhan setup sinyalini veto etmez."
+          ],
+          "supports": []
+        }
+      },
+      "lowerFrameContext": {
+        "timeframe": "1m",
+        "bias": "LONG",
+        "strength": 91,
+        "price": 0.0004755,
+        "atr": 8.926959834374258e-7,
+        "trend": {
+          "ema200": 0.0004749271343510354,
+          "alignment": "LONG",
+          "structure": "RANGE",
+          "ema200Side": "LONG",
+          "ema200Cross": {
+            "side": "UP",
+            "time": 1798706220000,
+            "index": 498,
+            "ageBars": 0
+          },
+          "lastBreak": {
+            "type": "TREND_BREAK",
+            "side": "UP",
+            "time": 1798706220000,
+            "price": 0.0004747,
+            "index": 498,
+            "breakClose": 0.0004755,
+            "ageBars": 0
+          }
+        },
+        "priceAction": {
+          "structureTrend": "RANGE",
+          "lastBreak": {
+            "type": "TREND_BREAK",
+            "side": "UP",
+            "time": 1798706220000,
+            "price": 0.0004747,
+            "index": 498,
+            "breakClose": 0.0004755,
+            "ageBars": 0
+          }
+        },
+        "supertrend": null,
+        "volume": null,
+        "supportResistance": null,
+        "liquidity": null,
+        "fibonacci": null,
+        "smartMoney": null,
+        "reasons": [
+          "Trend RANGE",
+          "EMA200 LONG",
+          "Trend kirilimi UP",
+          "EMA200 kirilimi UP"
+        ]
+      },
+      "indicatorContext": {
+        "timeframe": "1m",
+        "bias": "LONG",
+        "strength": 91,
+        "price": 0.0004755,
+        "atr": 8.926959834374258e-7,
+        "trend": {
+          "ema200": 0.0004749271343510354,
+          "alignment": "LONG",
+          "structure": "RANGE",
+          "ema200Side": "LONG",
+          "ema200Cross": {
+            "side": "UP",
+            "time": 1798706220000,
+            "index": 498,
+            "ageBars": 0
+          },
+          "lastBreak": {
+            "type": "TREND_BREAK",
+            "side": "UP",
+            "time": 1798706220000,
+            "price": 0.0004747,
+            "index": 498,
+            "breakClose": 0.0004755,
+            "ageBars": 0
+          }
+        },
+        "priceAction": {
+          "structureTrend": "RANGE",
+          "lastBreak": {
+            "type": "TREND_BREAK",
+            "side": "UP",
+            "time": 1798706220000,
+            "price": 0.0004747,
+            "index": 498,
+            "breakClose": 0.0004755,
+            "ageBars": 0
+          }
+        },
+        "supertrend": null,
+        "volume": null,
+        "supportResistance": null,
+        "liquidity": null,
+        "fibonacci": null,
+        "smartMoney": null,
+        "reasons": [
+          "Trend RANGE",
+          "EMA200 LONG",
+          "Trend kirilimi UP",
+          "EMA200 kirilimi UP"
+        ]
+      },
+      "entryTrigger": {
+        "type": "ORHAN_SR_BREAKOUT_CONFIRM",
+        "order": [
+          "SR_ZONE",
+          "COMPRESSION",
+          "BREAKOUT",
+          "CONFIRMATION",
+          "ENTRY"
+        ],
+        "zone": {
+          "price": 0.0004738666666666667,
+          "low": 0.00047355759166666666,
+          "high": 0.0004741757416666667,
+          "touches": 45,
+          "pivotTouches": 9,
+          "reactionTouches": 45,
+          "highTouches": 2,
+          "lowTouches": 7,
+          "roleReversal": true,
+          "strength": 49
+        },
+        "trendline": {
+          "side": "DESC_RESISTANCE",
+          "p1": {
+            "i": 375,
+            "time": 1798698840000,
+            "price": 0.00048
+          },
+          "p2": {
+            "i": 493,
+            "time": 1798705920000,
+            "price": 0.0004747
+          },
+          "slope": -4.491525423728831e-8,
+          "projected": 0.00047447542372881357,
+          "index": 498,
+          "touches": 3,
+          "violations": 0,
+          "ageBars": 5,
+          "distanceAtr": 1.15,
+          "score": 7.7
+        },
+        "confluence": {
+          "zoneTrendlineGapAtr": 0.68,
+          "required": true
+        },
+        "reclaim": {
+          "firstBreak": {
+            "index": 409,
+            "time": 1798700880000,
+            "close": 0.0004735
+          },
+          "roleRetest": {
+            "index": 410,
+            "time": 1798700940000,
+            "close": 0.0004735
+          },
+          "priorLiquidity": {
+            "index": 404,
+            "time": 1798700580000,
+            "price": 0.0004737
+          },
+          "liquiditySweep": {
+            "index": 474,
+            "time": 1798704780000,
+            "extreme": 0.0004699,
+            "tookLiquidity": true
+          },
+          "reclaim": {
+            "index": 497,
+            "time": 1798706160000,
+            "close": 0.0004746
+          },
+          "structuralStop": 0.00046973553499999996,
+          "stopBuffer": 1.6446499999999998e-7
+        },
+        "volumeImpulse": {
+          "ok": true,
+          "impulseOk": true,
+          "confirmOk": true,
+          "oppositeBlocks": false,
+          "breakout": {
+            "index": 497,
+            "time": 1798706160000,
+            "rvol": 1.41,
+            "bodyRatio": 0.86,
+            "bullish": true,
+            "bearish": false,
+            "deltaPct": 88.8,
+            "volume": 1669868,
+            "average": 1180745.8
+          },
+          "confirmation": {
+            "index": 498,
+            "time": 1798706220000,
+            "rvol": 23.19,
+            "bodyRatio": 0.35,
+            "bullish": true,
+            "bearish": false,
+            "deltaPct": 84.7,
+            "volume": 28671375,
+            "average": 1236445.8
+          },
+          "opposite": {
+            "index": 493,
+            "time": 1798705920000,
+            "rvol": 2.2,
+            "bodyRatio": 0.78,
+            "bullish": false,
+            "bearish": true,
+            "deltaPct": -46.3,
+            "volume": 4928451,
+            "average": 2236544.2
+          }
+        },
+        "compression": {
+          "ok": true,
+          "score": 4,
+          "descendingHighs": true,
+          "risingLows": true,
+          "rangeContract": true,
+          "nearZone": true,
+          "recentRange": 0.000005899999999999981,
+          "olderRange": 0.000006599999999999998,
+          "highs": [
+            {
+              "i": 423,
+              "time": 1798701720000,
+              "price": 0.0004752
+            },
+            {
+              "i": 432,
+              "time": 1798702260000,
+              "price": 0.0004761
+            },
+            {
+              "i": 447,
+              "time": 1798703160000,
+              "price": 0.0004767
+            },
+            {
+              "i": 493,
+              "time": 1798705920000,
+              "price": 0.0004747
+            }
+          ],
+          "lows": [
+            {
+              "i": 441,
+              "time": 1798702800000,
+              "price": 0.0004731
+            },
+            {
+              "i": 457,
+              "time": 1798703760000,
+              "price": 0.0004738
+            },
+            {
+              "i": 474,
+              "time": 1798704780000,
+              "price": 0.0004699
+            },
+            {
+              "i": 479,
+              "time": 1798705080000,
+              "price": 0.000471
+            }
+          ]
+        },
+        "breakout": {
+          "time": 1798706160000,
+          "index": 497,
+          "candle": {
+            "open": 0.000474,
+            "high": 0.0004746,
+            "low": 0.0004739,
+            "close": 0.0004746
+          },
+          "bodyAtr": 0.67,
+          "bodyRatio": 0.86,
+          "horizontalLevel": 0.0004738666666666667,
+          "trendlineLevel": 0.00047452033898305086,
+          "dualBreak": true,
+          "confluenceDistanceAtr": 0.73
+        },
+        "confirmation": {
+          "time": 1798706220000,
+          "index": 498,
+          "candle": {
+            "open": 0.0004746,
+            "high": 0.0004769,
+            "low": 0.0004743,
+            "close": 0.0004755
+          },
+          "holdsHorizontal": true,
+          "holdsTrend": true
+        },
+        "retest": {
+          "time": 1798706220000,
+          "index": 498,
+          "heldHorizontal": true,
+          "heldTrendline": true,
+          "candle": {
+            "open": 0.0004746,
+            "high": 0.0004769,
+            "low": 0.0004743,
+            "close": 0.0004755
+          }
+        }
+      },
+      "entrySequence": {
+        "breakout": {
+          "time": 1798706160000,
+          "index": 497,
+          "candle": {
+            "open": 0.000474,
+            "high": 0.0004746,
+            "low": 0.0004739,
+            "close": 0.0004746
+          },
+          "bodyAtr": 0.67,
+          "bodyRatio": 0.86,
+          "horizontalLevel": 0.0004738666666666667,
+          "trendlineLevel": 0.00047452033898305086,
+          "dualBreak": true,
+          "confluenceDistanceAtr": 0.73
+        },
+        "confirmation": {
+          "time": 1798706220000,
+          "index": 498,
+          "candle": {
+            "open": 0.0004746,
+            "high": 0.0004769,
+            "low": 0.0004743,
+            "close": 0.0004755
+          },
+          "holdsHorizontal": true,
+          "holdsTrend": true
+        },
+        "retest": {
+          "time": 1798706220000,
+          "index": 498,
+          "heldHorizontal": true,
+          "heldTrendline": true,
+          "candle": {
+            "open": 0.0004746,
+            "high": 0.0004769,
+            "low": 0.0004743,
+            "close": 0.0004755
+          }
+        },
+        "ageBars": 1
+      },
+      "liquidityEvidence": null,
+      "majorObstacle": null,
+      "riskAtr": 6.46,
+      "commentary": "ORHAN SETUP — Destek/direnç kırılımı → rol değişimi → likidite süpürmesi → yeniden içeri giriş → trend çizgisi kırılımı + onay. HTF bilgi: 1W ↓ · 1D ↓ · 4H ↓ · 1H ↓. Bolge 0.0004736–0.0004742 · temas 45 · rol degisimi EVET · sikisma 4/4. LONG giris 0.0004755. STOP 0.0004697 · TP1 0.0004827 · TP2 0.000487 · TP3 0.0004928. STOP rastgele ATR değildir; likiditeyi alan son yapısal dip/tepenin hemen dışındadır. TP1 sonrası stop girişe, TP2 sonrası TP1 seviyesine taşınır.",
+      "commentaryProvider": "SAOMI ORHAN MANUAL S/R + TRENDLINE CONFLUENCE"
     }
   },
-  "activeSignals": {},
+  "activeSignals": {
+    "RVNUSDT|futures|1m|LONG|ORHAN_SR_BREAKOUT_CONFIRM:1798706220000": {
+      "fingerprint": "RVNUSDT|futures|1m|LONG|SHORT|ORHAN_SR_BREAKOUT_CONFIRM|0||0||0||",
+      "structureKey": "RVNUSDT|futures|1m|LONG|SHORT|ORHAN_SR_BREAKOUT_CONFIRM|0||0||0||",
+      "signalId": "RVNUSDT|futures|1m|LONG|ORHAN_SR_BREAKOUT_CONFIRM:1798706220000",
+      "symbol": "RVNUSDT",
+      "market": "futures",
+      "timeframe": "1m",
+      "direction": "LONG",
+      "confidence": 94,
+      "riskReward": 3,
+      "sentAt": "2026-12-31T08:38:22.724Z",
+      "entry": 0.0004755,
+      "stop": 0.00046973553499999996,
+      "tp1": 0.00048270558125000006,
+      "tp2": 0.0004870289300000001,
+      "tp3": 0.0004927933950000002,
+      "messageId": 1280,
+      "analysisVersion": "RC5.48_ORHAN_SR_BREAKOUT_CONFIRM",
+      "setupVersion": "RC5.62_ORHAN_VOLUME_IMPULSE",
+      "cohortTarget": 20,
+      "topDownContext": {
+        "version": "RC5.48_ORHAN_SR_BREAKOUT_CONFIRM",
+        "order": [
+          "1w",
+          "1d",
+          "4h",
+          "1h"
+        ],
+        "builtAt": "2026-12-31T08:38:21.977Z",
+        "frames": [
+          {
+            "timeframe": "1w",
+            "bias": "SHORT",
+            "strength": 91,
+            "price": 0.0005369,
+            "atr": 0.00029766307327238646,
+            "trend": {
+              "ema200": 0.020744519940548885,
+              "alignment": "SHORT",
+              "structure": "DOWN",
+              "ema200Side": "SHORT",
+              "ema200Cross": null,
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1788739200000,
+                "price": 0.002551,
+                "index": 289,
+                "breakClose": 0.002254,
+                "ageBars": 15
+              }
+            },
+            "priceAction": {
+              "structureTrend": "DOWN",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1788739200000,
+                "price": 0.002551,
+                "index": 289,
+                "breakClose": 0.002254,
+                "ageBars": 15
+              }
+            },
+            "supertrend": null,
+            "volume": null,
+            "supportResistance": null,
+            "liquidity": null,
+            "fibonacci": null,
+            "smartMoney": null,
+            "reasons": [
+              "Trend DOWN",
+              "EMA200 SHORT",
+              "Trend kirilimi DOWN"
+            ]
+          },
+          {
+            "timeframe": "1d",
+            "bias": "SHORT",
+            "strength": 79,
+            "price": 0.0004663,
+            "atr": 0.000057706165678505237,
+            "trend": {
+              "ema200": 0.002330998137311132,
+              "alignment": "SHORT",
+              "structure": "RANGE",
+              "ema200Side": "SHORT",
+              "ema200Cross": null,
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798416000000,
+                "price": 0.0005124,
+                "index": 496,
+                "breakClose": 0.0004933,
+                "ageBars": 2
+              }
+            },
+            "priceAction": {
+              "structureTrend": "RANGE",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798416000000,
+                "price": 0.0005124,
+                "index": 496,
+                "breakClose": 0.0004933,
+                "ageBars": 2
+              }
+            },
+            "supertrend": null,
+            "volume": null,
+            "supportResistance": null,
+            "liquidity": null,
+            "fibonacci": null,
+            "smartMoney": null,
+            "reasons": [
+              "Trend RANGE",
+              "EMA200 SHORT",
+              "Trend kirilimi DOWN"
+            ]
+          },
+          {
+            "timeframe": "4h",
+            "bias": "SHORT",
+            "strength": 91,
+            "price": 0.000475,
+            "atr": 0.000015187740672675585,
+            "trend": {
+              "ema200": 0.0006528639753466406,
+              "alignment": "SHORT",
+              "structure": "DOWN",
+              "ema200Side": "SHORT",
+              "ema200Cross": null,
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798545600000,
+                "price": 0.000478,
+                "index": 488,
+                "breakClose": 0.0004651,
+                "ageBars": 10
+              }
+            },
+            "priceAction": {
+              "structureTrend": "DOWN",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798545600000,
+                "price": 0.000478,
+                "index": 488,
+                "breakClose": 0.0004651,
+                "ageBars": 10
+              }
+            },
+            "supertrend": null,
+            "volume": null,
+            "supportResistance": null,
+            "liquidity": null,
+            "fibonacci": null,
+            "smartMoney": null,
+            "reasons": [
+              "Trend DOWN",
+              "EMA200 SHORT",
+              "Trend kirilimi DOWN"
+            ]
+          },
+          {
+            "timeframe": "1h",
+            "bias": "SHORT",
+            "strength": 79,
+            "price": 0.000475,
+            "atr": 0.000007006762721604468,
+            "trend": {
+              "ema200": 0.0005200441814854254,
+              "alignment": "SHORT",
+              "structure": "RANGE",
+              "ema200Side": "SHORT",
+              "ema200Cross": null,
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798660800000,
+                "price": 0.0004595,
+                "index": 487,
+                "breakClose": 0.0004594,
+                "ageBars": 11
+              }
+            },
+            "priceAction": {
+              "structureTrend": "RANGE",
+              "lastBreak": {
+                "type": "TREND_BREAK",
+                "side": "DOWN",
+                "time": 1798660800000,
+                "price": 0.0004595,
+                "index": 487,
+                "breakClose": 0.0004594,
+                "ageBars": 11
+              }
+            },
+            "supertrend": null,
+            "volume": null,
+            "supportResistance": null,
+            "liquidity": null,
+            "fibonacci": null,
+            "smartMoney": null,
+            "reasons": [
+              "Trend RANGE",
+              "EMA200 SHORT",
+              "Trend kirilimi DOWN"
+            ]
+          }
+        ],
+        "major": {
+          "direction": "SHORT",
+          "longScore": 0,
+          "shortScore": 10,
+          "conviction": 90,
+          "summary": "1W ↓ · 1D ↓ · 4H ↓ · 1H ↓",
+          "warnings": [],
+          "supports": []
+        },
+        "decision": {
+          "allowed": true,
+          "direction": "LONG",
+          "majorDirection": "SHORT",
+          "summary": "1W ↓ · 1D ↓ · 4H ↓ · 1H ↓",
+          "conviction": 90,
+          "blockers": [],
+          "warnings": [
+            "HTF bilgi amaclidir; Orhan setup sinyalini veto etmez."
+          ],
+          "supports": []
+        }
+      },
+      "lowerFrameContext": {
+        "timeframe": "1m",
+        "bias": "LONG",
+        "strength": 91,
+        "price": 0.0004755,
+        "atr": 8.926959834374258e-7,
+        "trend": {
+          "ema200": 0.0004749271343510354,
+          "alignment": "LONG",
+          "structure": "RANGE",
+          "ema200Side": "LONG",
+          "ema200Cross": {
+            "side": "UP",
+            "time": 1798706220000,
+            "index": 498,
+            "ageBars": 0
+          },
+          "lastBreak": {
+            "type": "TREND_BREAK",
+            "side": "UP",
+            "time": 1798706220000,
+            "price": 0.0004747,
+            "index": 498,
+            "breakClose": 0.0004755,
+            "ageBars": 0
+          }
+        },
+        "priceAction": {
+          "structureTrend": "RANGE",
+          "lastBreak": {
+            "type": "TREND_BREAK",
+            "side": "UP",
+            "time": 1798706220000,
+            "price": 0.0004747,
+            "index": 498,
+            "breakClose": 0.0004755,
+            "ageBars": 0
+          }
+        },
+        "supertrend": null,
+        "volume": null,
+        "supportResistance": null,
+        "liquidity": null,
+        "fibonacci": null,
+        "smartMoney": null,
+        "reasons": [
+          "Trend RANGE",
+          "EMA200 LONG",
+          "Trend kirilimi UP",
+          "EMA200 kirilimi UP"
+        ]
+      },
+      "indicatorContext": {
+        "timeframe": "1m",
+        "bias": "LONG",
+        "strength": 91,
+        "price": 0.0004755,
+        "atr": 8.926959834374258e-7,
+        "trend": {
+          "ema200": 0.0004749271343510354,
+          "alignment": "LONG",
+          "structure": "RANGE",
+          "ema200Side": "LONG",
+          "ema200Cross": {
+            "side": "UP",
+            "time": 1798706220000,
+            "index": 498,
+            "ageBars": 0
+          },
+          "lastBreak": {
+            "type": "TREND_BREAK",
+            "side": "UP",
+            "time": 1798706220000,
+            "price": 0.0004747,
+            "index": 498,
+            "breakClose": 0.0004755,
+            "ageBars": 0
+          }
+        },
+        "priceAction": {
+          "structureTrend": "RANGE",
+          "lastBreak": {
+            "type": "TREND_BREAK",
+            "side": "UP",
+            "time": 1798706220000,
+            "price": 0.0004747,
+            "index": 498,
+            "breakClose": 0.0004755,
+            "ageBars": 0
+          }
+        },
+        "supertrend": null,
+        "volume": null,
+        "supportResistance": null,
+        "liquidity": null,
+        "fibonacci": null,
+        "smartMoney": null,
+        "reasons": [
+          "Trend RANGE",
+          "EMA200 LONG",
+          "Trend kirilimi UP",
+          "EMA200 kirilimi UP"
+        ]
+      },
+      "entryTrigger": {
+        "type": "ORHAN_SR_BREAKOUT_CONFIRM",
+        "order": [
+          "SR_ZONE",
+          "COMPRESSION",
+          "BREAKOUT",
+          "CONFIRMATION",
+          "ENTRY"
+        ],
+        "zone": {
+          "price": 0.0004738666666666667,
+          "low": 0.00047355759166666666,
+          "high": 0.0004741757416666667,
+          "touches": 45,
+          "pivotTouches": 9,
+          "reactionTouches": 45,
+          "highTouches": 2,
+          "lowTouches": 7,
+          "roleReversal": true,
+          "strength": 49
+        },
+        "trendline": {
+          "side": "DESC_RESISTANCE",
+          "p1": {
+            "i": 375,
+            "time": 1798698840000,
+            "price": 0.00048
+          },
+          "p2": {
+            "i": 493,
+            "time": 1798705920000,
+            "price": 0.0004747
+          },
+          "slope": -4.491525423728831e-8,
+          "projected": 0.00047447542372881357,
+          "index": 498,
+          "touches": 3,
+          "violations": 0,
+          "ageBars": 5,
+          "distanceAtr": 1.15,
+          "score": 7.7
+        },
+        "confluence": {
+          "zoneTrendlineGapAtr": 0.68,
+          "required": true
+        },
+        "reclaim": {
+          "firstBreak": {
+            "index": 409,
+            "time": 1798700880000,
+            "close": 0.0004735
+          },
+          "roleRetest": {
+            "index": 410,
+            "time": 1798700940000,
+            "close": 0.0004735
+          },
+          "priorLiquidity": {
+            "index": 404,
+            "time": 1798700580000,
+            "price": 0.0004737
+          },
+          "liquiditySweep": {
+            "index": 474,
+            "time": 1798704780000,
+            "extreme": 0.0004699,
+            "tookLiquidity": true
+          },
+          "reclaim": {
+            "index": 497,
+            "time": 1798706160000,
+            "close": 0.0004746
+          },
+          "structuralStop": 0.00046973553499999996,
+          "stopBuffer": 1.6446499999999998e-7
+        },
+        "volumeImpulse": {
+          "ok": true,
+          "impulseOk": true,
+          "confirmOk": true,
+          "oppositeBlocks": false,
+          "breakout": {
+            "index": 497,
+            "time": 1798706160000,
+            "rvol": 1.41,
+            "bodyRatio": 0.86,
+            "bullish": true,
+            "bearish": false,
+            "deltaPct": 88.8,
+            "volume": 1669868,
+            "average": 1180745.8
+          },
+          "confirmation": {
+            "index": 498,
+            "time": 1798706220000,
+            "rvol": 23.19,
+            "bodyRatio": 0.35,
+            "bullish": true,
+            "bearish": false,
+            "deltaPct": 84.7,
+            "volume": 28671375,
+            "average": 1236445.8
+          },
+          "opposite": {
+            "index": 493,
+            "time": 1798705920000,
+            "rvol": 2.2,
+            "bodyRatio": 0.78,
+            "bullish": false,
+            "bearish": true,
+            "deltaPct": -46.3,
+            "volume": 4928451,
+            "average": 2236544.2
+          }
+        },
+        "compression": {
+          "ok": true,
+          "score": 4,
+          "descendingHighs": true,
+          "risingLows": true,
+          "rangeContract": true,
+          "nearZone": true,
+          "recentRange": 0.000005899999999999981,
+          "olderRange": 0.000006599999999999998,
+          "highs": [
+            {
+              "i": 423,
+              "time": 1798701720000,
+              "price": 0.0004752
+            },
+            {
+              "i": 432,
+              "time": 1798702260000,
+              "price": 0.0004761
+            },
+            {
+              "i": 447,
+              "time": 1798703160000,
+              "price": 0.0004767
+            },
+            {
+              "i": 493,
+              "time": 1798705920000,
+              "price": 0.0004747
+            }
+          ],
+          "lows": [
+            {
+              "i": 441,
+              "time": 1798702800000,
+              "price": 0.0004731
+            },
+            {
+              "i": 457,
+              "time": 1798703760000,
+              "price": 0.0004738
+            },
+            {
+              "i": 474,
+              "time": 1798704780000,
+              "price": 0.0004699
+            },
+            {
+              "i": 479,
+              "time": 1798705080000,
+              "price": 0.000471
+            }
+          ]
+        },
+        "breakout": {
+          "time": 1798706160000,
+          "index": 497,
+          "candle": {
+            "open": 0.000474,
+            "high": 0.0004746,
+            "low": 0.0004739,
+            "close": 0.0004746
+          },
+          "bodyAtr": 0.67,
+          "bodyRatio": 0.86,
+          "horizontalLevel": 0.0004738666666666667,
+          "trendlineLevel": 0.00047452033898305086,
+          "dualBreak": true,
+          "confluenceDistanceAtr": 0.73
+        },
+        "confirmation": {
+          "time": 1798706220000,
+          "index": 498,
+          "candle": {
+            "open": 0.0004746,
+            "high": 0.0004769,
+            "low": 0.0004743,
+            "close": 0.0004755
+          },
+          "holdsHorizontal": true,
+          "holdsTrend": true
+        },
+        "retest": {
+          "time": 1798706220000,
+          "index": 498,
+          "heldHorizontal": true,
+          "heldTrendline": true,
+          "candle": {
+            "open": 0.0004746,
+            "high": 0.0004769,
+            "low": 0.0004743,
+            "close": 0.0004755
+          }
+        }
+      },
+      "entrySequence": {
+        "breakout": {
+          "time": 1798706160000,
+          "index": 497,
+          "candle": {
+            "open": 0.000474,
+            "high": 0.0004746,
+            "low": 0.0004739,
+            "close": 0.0004746
+          },
+          "bodyAtr": 0.67,
+          "bodyRatio": 0.86,
+          "horizontalLevel": 0.0004738666666666667,
+          "trendlineLevel": 0.00047452033898305086,
+          "dualBreak": true,
+          "confluenceDistanceAtr": 0.73
+        },
+        "confirmation": {
+          "time": 1798706220000,
+          "index": 498,
+          "candle": {
+            "open": 0.0004746,
+            "high": 0.0004769,
+            "low": 0.0004743,
+            "close": 0.0004755
+          },
+          "holdsHorizontal": true,
+          "holdsTrend": true
+        },
+        "retest": {
+          "time": 1798706220000,
+          "index": 498,
+          "heldHorizontal": true,
+          "heldTrendline": true,
+          "candle": {
+            "open": 0.0004746,
+            "high": 0.0004769,
+            "low": 0.0004743,
+            "close": 0.0004755
+          }
+        },
+        "ageBars": 1
+      },
+      "liquidityEvidence": null,
+      "majorObstacle": null,
+      "riskAtr": 6.46,
+      "commentary": "ORHAN SETUP — Destek/direnç kırılımı → rol değişimi → likidite süpürmesi → yeniden içeri giriş → trend çizgisi kırılımı + onay. HTF bilgi: 1W ↓ · 1D ↓ · 4H ↓ · 1H ↓. Bolge 0.0004736–0.0004742 · temas 45 · rol degisimi EVET · sikisma 4/4. LONG giris 0.0004755. STOP 0.0004697 · TP1 0.0004827 · TP2 0.000487 · TP3 0.0004928. STOP rastgele ATR değildir; likiditeyi alan son yapısal dip/tepenin hemen dışındadır. TP1 sonrası stop girişe, TP2 sonrası TP1 seviyesine taşınır.",
+      "commentaryProvider": "SAOMI ORHAN MANUAL S/R + TRENDLINE CONFLUENCE",
+      "status": "WAIT_ENTRY",
+      "stage": 0,
+      "enteredAt": null,
+      "lastCheckedAt": "2026-12-31T08:38:22.724Z",
+      "notified": {
+        "entry": false,
+        "tp1": false,
+        "tp2": false,
+        "tp3": false,
+        "stop": false,
+        "ambiguous": false
+      }
+    }
+  },
   "history": [
     {
       "fingerprint": "SUSHIUSDT|futures|1m|LONG|NEUTRAL|ORHAN_SR_BREAKOUT_CONFIRM|0||0||0||",
@@ -295959,51 +297172,51 @@
     }
   },
   "scannerUniverse": {
-    "cursor": 391,
+    "cursor": 431,
     "total": 561,
-    "lastRefreshAt": "2026-12-31T01:42:24.753Z",
-    "lastBatchAt": "2026-12-31T01:42:24.753Z",
+    "lastRefreshAt": "2026-12-31T08:37:26.879Z",
+    "lastBatchAt": "2026-12-31T08:37:26.879Z",
     "lastBatch": [
-      "OGNUSDT",
-      "OGUSDT",
-      "ONDOUSDT",
-      "ONEUSDT",
-      "ONGUSDT",
-      "ONTUSDT",
-      "ONUSDT",
-      "OPENUSDT",
-      "OPGUSDT",
-      "OPNUSDT",
-      "OPUSDT",
-      "ORCAUSDT",
-      "ORDERUSDT",
-      "ORDIUSDC",
-      "ORDIUSDT",
-      "OUSDT",
-      "PARTIUSDT",
-      "PAXGUSDT",
-      "PENDLEUSDT",
-      "PENGUUSDC",
-      "PENGUUSDT",
-      "PEOPLEUSDT",
-      "PHAROSUSDT",
-      "PHAUSDT",
-      "PIEVERSEUSDT",
-      "PIPPINUSDT",
-      "PIXELUSDT",
-      "PLAYUSDT",
-      "PLUMEUSDT",
-      "POLUSDT",
-      "POLYXUSDT",
-      "PONSUSDT",
-      "POPCATUSDT",
-      "PORTALUSDT",
-      "POWERUSDT",
-      "POWRUSDT",
-      "PREDICTUSDT",
-      "PRLUSDT",
-      "PROMUSDT",
-      "PROVEUSDT"
+      "PUMPUSDT",
+      "PUNDIXUSDT",
+      "PYTHUSDT",
+      "QNTUSDT",
+      "QTUMUSDT",
+      "QUSDT",
+      "RAREUSDT",
+      "RAVEUSDT",
+      "RAYSOLUSDT",
+      "RECALLUSDT",
+      "REDUSDT",
+      "RENDERUSDT",
+      "RESOLVUSDT",
+      "REUSDT",
+      "REZUSDT",
+      "RIFUSDT",
+      "RIVERUSDT",
+      "RLCUSDT",
+      "ROBOUSDT",
+      "RONINUSDT",
+      "ROSEUSDT",
+      "RPLUSDT",
+      "RSRUSDT",
+      "RUNEUSDT",
+      "RVNUSDT",
+      "SAFEUSDT",
+      "SAGAUSDT",
+      "SAHARAUSDT",
+      "SANDUSDT",
+      "SANTOSUSDT",
+      "SAPIENUSDT",
+      "SCRUSDT",
+      "SEIUSDT",
+      "SENTUSDT",
+      "SFPUSDT",
+      "SHELLUSDT",
+      "SIGNUSDT",
+      "SIRENUSDT",
+      "SKLUSDT",
+      "SKRUSDT"
     ],
     "batchSize": 40,
     "cyclesCompleted": 31
@@ -296023,7 +297236,7 @@
     "endpoint": "https://saomi-trade-ai.vercel.app",
     "allFutures": true,
     "validated": true,
-    "validatedAt": "2026-12-31T01:42:23.015Z",
+    "validatedAt": "2026-12-31T08:37:25.742Z",
     "symbolPolicy": "binance-usdm-trading-perpetual",
     "probeSymbol": "0GUSDT"
   }
